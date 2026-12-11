@@ -72,7 +72,7 @@ export default function StudentCard(props: Student) {
             <FavoriteButton
     isFavorite={props.isFavorite}
     onToggle={props.onToggleFavorite}
-/>
+/>  
 
         </div>
     )
