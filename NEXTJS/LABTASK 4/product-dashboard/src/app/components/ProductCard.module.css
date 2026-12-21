@@ -1,0 +1,18 @@
+.card {
+    background-color: var(--card-background);
+    color: #171717;
+    border: 1px solid var(--card-border);
+    padding: var(--card-padding);
+    border-radius: 10px;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+}
+
+.title {
+    font-size: var(--heading-size);
+    font-weight: bold;
+}
+
+.link {
+    color: var(--primary-color);
+    text-decoration: underline;
+}
